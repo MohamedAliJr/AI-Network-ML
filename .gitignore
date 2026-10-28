@@ -6,4 +6,5 @@ data/*.csv
 models/*.joblib
 results/*.png
 results/*.txt
+results/*.csv
 .DS_Store
