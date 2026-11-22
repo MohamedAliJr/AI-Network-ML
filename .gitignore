@@ -6,3 +6,4 @@ data/*
 models/*.joblib
 results/*
 .DS_Store
+models/**/*.joblib
